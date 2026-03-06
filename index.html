@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimento | Fisioterapia</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- whatsapp fixo -->
+    <a href="https://wa.me/55119999999999" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- header composto dos dois layouts: logo + navegação + contato (inspirado na imagem 003) -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <h1>Movimento <span>Fisioterapia</span></h1>
+            </div>
+            <nav class="nav-menu">
+                <a href="#">Home</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <div class="header-contact">
+                <span class="phone"><i class="fas fa-phone-alt" style="color:#2f9e79;"></i> (11) 99999-9999</span>
+                <a href="#contato" class="btn-outline">Fale conosco</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO: primeira dobra com imagem e botões (descrição) -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h2>Recuperando sua mobilidade <i>com atendimento</i> especializado e humanizado</h2>
+                <p style="font-size: 1.3rem; color: #2b5f5a;">Cuidado e resultado que você merece.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn-primary"><i class="fas fa-calendar-check"></i> Agendar Avaliação</a>
+                    <a href="https://wa.me/55119999999999" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Falar no WhatsApp</a>
+                </div>
+                <!-- pequeno diferencial extra -->
+                <p style="margin-top: 30px; display: flex; gap: 15px; color: #2e6b63;"><i class="fas fa-check-circle"></i> Atendimento individualizado</p>
+            </div>
+            <div class="hero-image">
+                <div class="placeholder-img">
+                    <i class="fas fa-hand-holding-heart"></i> <span>Fisioterapeuta auxiliando paciente</span>
+                </div>
+                <!-- legenda de confiança -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE A CLÍNICA / PROFISSIONAL (com foto e crefito) -->
+    <section id="sobre">
+        <div class="container">
+            <h2 class="section-title">Quem cuida de você</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Clínica Movimento </h3>
+                    <p style="font-size: 1.2rem;">Especializada em reabilitação física, prevenção de lesões e melhora da qualidade de vida. Trabalhamos com técnicas modernas e atendimento personalizado.</p>
+                    <div class="about-crefito">
+                        <p><i class="fas fa-user-md"></i> <strong>Dr. Lucas</strong> — CREFITO: 123456</p>
+                        <p><i class="fas fa-star"></i> Especialista em Ortopedia e Traumato</p>
+                        <p><i class="fas fa-clock"></i> 8 anos de experiência</p>
+                        <p><i class="fas fa-graduation-cap"></i> Pós em Pilates Clínico e Liberação Miofascial</p>
+                    </div>
+                    <p>Aqui você é tratado com respeito e atenção individual. Nossa missão é devolver sua qualidade de vida com segurança.</p>
+                </div>
+                <div class="about-photo">
+                    <div class="photo-placeholder">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h4>Dr. Lucas</h4>
+                    <p>Fisioterapeuta · CREFITO 123456</p>
+                    <div style="background: rgba(255,255,255,0.4); padding: 15px; border-radius: 40px; margin-top: 15px; font-size:0.9rem;">
+                        <i class="fas fa-envelope"></i> dr.lucas@movimento.com<br>
+                        <i class="fas fa-phone"></i> +55 12 3456-7890
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS (cards com descrição e benefício) -->
+    <section id="servicos" style="background: #f5fdfb;">
+        <div class="container">
+            <h2 class="section-title">Nossos serviços</h2>
+            <p class="section-sub">Cada tratamento é pensado para sua recuperação completa.</p>
+            <div class="services-grid">
+                <!-- card 1 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-bone"></i></div>
+                    <h3>Fisioterapia Ortopédica</h3>
+                    <p>Tratamento de fraturas, tendinites e dores articulares.</p>
+                    <span class="service-benefit">✅ alívio da dor e recuperação funcional</span><br>
+                    <a href="#" class="service-btn">Agendar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- card 2 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-syringe"></i></div>
+                    <h3>Reabilitação Pós-Cirúrgica</h3>
+                    <p>Acompanhamento seguro após cirurgias ortopédicas.</p>
+                    <span class="service-benefit">✅ retorno mais rápido às atividades</span><br>
+                    <a href="#" class="service-btn">Agendar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- card 3 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-futbol"></i></div>
+                    <h3>Fisioterapia Esportiva</h3>
+                    <p>Prevenção e tratamento de lesões esportivas.</p>
+                    <span class="service-benefit">✅ performance e fortalecimento</span><br>
+                    <a href="#" class="service-btn">Agendar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- card 4 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-spine"></i></div>
+                    <h3>Tratamento para Dor Lombar</h3>
+                    <p>Abordagem específica para dores na coluna.</p>
+                    <span class="service-benefit">✅ melhora da postura e fim das dores</span><br>
+                    <a href="#" class="service-btn">Agendar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- card 5 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-pilates"></i></div>
+                    <h3>Pilates Clínico</h3>
+                    <p>Fortalece e alonga com acompanhamento.</p>
+                    <span class="service-benefit">✅ estabilidade e controle motor</span><br>
+                    <a href="#" class="service-btn">Agendar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- card 6 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3>Liberação Miofascial</h3>
+                    <p>Alívio de tensões e pontos de gatilho.</p>
+                    <span class="service-benefit">✅ relaxamento muscular e flexibilidade</span><br>
+                    <a href="#" class="service-btn">Agendar <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS (com estrelas) -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">O que nossos pacientes dizem</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">“Depois da cirurgia no joelho, recuperei meus movimentos com segurança. Atendimento excelente!”</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div class="author-info"><h4>Joana S.</h4><p>paciente há 6 meses</p></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">“As sessões de pilates clínico mudaram minha postura. Equipe muito atenciosa.”</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div class="author-info"><h4>Carlos M.</h4><p>paciente há 1 ano</p></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">“Ótimo ambiente, profissionais qualificados. Saí de lá sem dor após 3 sessões.”</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div class="author-info"><h4>Marina C.</h4><p>paciente</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Nossos diferenciais</h2>
+            <div class="differentials-grid">
+                <div class="diff-item"><div class="diff-icon"><i class="fas fa-user-check"></i></div><h4>Atendimento individualizado</h4><p>Você é único, seu tratamento também.</p></div>
+                <div class="diff-item"><div class="diff-icon"><i class="fas fa-tools"></i></div><h4>Equipamentos modernos</h4><p>Tecnologia de ponta para sua reabilitação.</p></div>
+                <div class="diff-item"><div class="diff-icon"><i class="fas fa-spa"></i></div><h4>Ambiente confortável</h4><p>Espaço pensado para seu bem-estar.</p></div>
+                <div class="diff-item"><div class="diff-icon"><i class="fas fa-clipboard-list"></i></div><h4>Avaliação detalhada</h4><p>Diagnóstico preciso para cada caso.</p></div>
+                <div class="diff-item"><div class="diff-icon"><i class="fas fa-chart-line"></i></div><h4>Plano personalizado</h4><p>Metas claras e evolução mensurável.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO + LOCALIZAÇÃO (inspirado nos dados da primeira imagem) -->
+    <section id="contato" style="padding-bottom: 30px;">
+        <div class="container">
+            <div class="contact-row">
+                <div class="contact-details">
+                    <h3>Onde estamos</h3>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon"><i class="fas fa-map-pin"></i></div>
+                        <div class="contact-info-text"><strong>Endereço</strong> Rua exemplo, 900 </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-info-text"><strong>Telefone / WhatsApp</strong> (11) 99999-9999</div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon"><i class="fas fa-clock"></i></div>
+                        <div class="contact-info-text"><strong>Horário</strong> Seg a Sex 7h–20h</div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-info-text"><strong>E-mail</strong> contato@movimento.com</div>
+                    </div>
+                    <div style="background: #e0f2ef; border-radius: 20px; padding: 20px; margin-top: 15px;">
+                        <p><i class="fas fa-user-md"></i> <strong>Dr. Lucas</strong> — disponível para contato direto:</p>
+                        <p><i class="fab fa-whatsapp"></i> (11) 99999-9999  |  <i class="fas fa-envelope"></i> dr.Lucas@movimento.com</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="map-placeholder">
+                        <i class="fas fa-map"></i>
+                        <span>Mapa interativo – Rua da exemplo, 900</span>
+                    </div>
+                </div>
+            </div>
+            <div class="cta-final">
+                <h4>Comece sua recuperação hoje mesmo.</h4>
+                <a href="#" class="btn-large"><i class="fas fa-calendar-week"></i> Agendar avaliação</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER com crédito e navegação (como na primeira imagem) -->
+    <footer class="footer">
+        <div class="container">
+            <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-bottom: 20px;">
+            </div>
+            <p>Movimento – Fisioterapia e Bem-estar © 2026</p>
+            <p style="margin-top: 10px; font-size: 0.8rem; opacity: 0.6;"><i class="fas fa-heart" style="color:#2f9e79;"></i> Cuidado humanizado em cada detalhe</p>
+        </div>
+    </footer>
+</body>
+</html>
